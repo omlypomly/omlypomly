@@ -1,4 +1,4 @@
-# Hey, I'm Om.
+# Hi, I'm Om.
 
 I build fintech software: fraud detection, machine learning on transaction data, and full-stack apps that handle money. I'm looking for a **fintech internship**.
 
